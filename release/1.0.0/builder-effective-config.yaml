@@ -1,0 +1,26 @@
+directories:
+  output: release/${version}
+  buildResources: build
+appId: com.mtn.recharge
+productName: RECHARGE & BUMPAY 2.0
+asar: true
+files:
+  - filter:
+      - out
+      - dist
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+  icon: resources/icon.ico
+  requestedExecutionLevel: asInvoker
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  deleteAppDataOnUninstall: false
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: RECHARGE & BUMPAY 2.0
+electronVersion: 31.7.6
